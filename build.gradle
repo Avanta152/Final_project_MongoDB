@@ -1,0 +1,19 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.mongodb:mongodb-driver-sync:5.2.1'
+}
+
+application {
+    mainClass = 'FoodNutritionGUI'
+}
+
+run {
+    standardInput = System.in
+}
